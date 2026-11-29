@@ -1,0 +1,20 @@
+{
+  "id": "completeness-reduced-fundamental-quandle-welded-links",
+  "title": "Completeness of the reduced fundamental quandle of welded links",
+  "statement": "For a welded link $L$, let $Q_L$ be its fundamental quandle and $R(Q_L)$ its universal reduced quotient in the sense of Darné, Nilpotent quandles, Definition 7.1 and Fact 7.3: a reduced quandle has trivial subquandles on each orbit of its inner automorphism group. Conjecture (Remark 7.31): the reduced fundamental quandle is a complete invariant of welded links modulo welded link-homotopy and taking reversed mirror images of non-split components in the four-dimensional sphere, with the equivalence conventions of the cited source. Prove this completeness statement, or give a counterexample.",
+  "why_open": "Jacques Darné explicitly formulates the conjecture in Remark 7.31, p. 43 of Nilpotent quandles, arXiv:2205.02480v3 (October 2026). Corollary 7.29 establishes equivalence of the reduced fundamental quandle with the weak reduced peripheral system; the known completeness result for the stronger system retaining preferred longitudes does not settle the conjecture for the weak invariant. No resolution was found in the literature checked for this proposal. This is distinct from completeness of the ordinary fundamental quandle or biquandle, and from classifying link-homotopy by counting invariants.",
+  "references": [
+    "https://arxiv.org/abs/2205.02480v3",
+    "https://arxiv.org/pdf/2205.02480v3#page=43",
+    "https://doi.org/10.1016/j.aim.2026.110977"
+  ],
+  "fields": [
+    "Algebraic Topology",
+    "General Algebra"
+  ],
+  "authors": [
+    "Jacques Darné"
+  ],
+  "year": 2026,
+  "proposer": "555tery"
+}
