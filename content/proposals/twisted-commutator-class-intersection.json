@@ -1,0 +1,22 @@
+{
+  "id": "twisted-commutator-class-intersection",
+  "title": "Intersection of descending inner twisted commutator classes",
+  "statement": "Let $G$ be a group such that for every $g\\in G$ the set $H_g=\\{[x,g]:x\\in G\\}$ is a subgroup, where $[x,g]=x^{-1}g^{-1}xg$. For any sequence $g_1,g_2,\\ldots$ in $G$, define $c_1=g_1$ and $c_{n+1}=[c_n,g_{n+1}]$ for $n\\ge1$. Must $\\bigcap_{n\\ge1}H_{c_n}=\\{1\\}$? There is no finite-generation assumption. This is Problem 2 of Goncalves and Nasybullov (2017 preprint).",
+  "why_open": "Problem 2 of On groups where the twisted conjugacy class of the unit element is a subgroup (2017 preprint) asks this intersection question. Our issue 8 documents several candidate counterexamples, including a countable group of rational upper-triangular 3 by 3 matrices. The finitely generated residual-nilpotence problem is different. An AI-assisted candidate solution is publicly documented in the linked research repository. We have not identified an independent solution of the exact target in our targeted literature audit, but independent mathematical review, source fidelity and priority verification remain pending. This is a request for catalogue inclusion and independent assessment, not an assertion that no solution has been claimed. Maintainers are asked whether the historical problem should use the community proposal route or a claimed-result classification.",
+  "references": [
+    "https://arxiv.org/abs/1705.06842v1",
+    "https://doi.org/10.1080/00927872.2018.1498873",
+    "https://doi.org/10.1007/s00013-024-02025-6",
+    "https://github.com/555tery/quandle-orbit-series/issues/8",
+    "https://github.com/555tery/quandle-orbit-series/issues/8#issuecomment-7193594274"
+  ],
+  "fields": [
+    "Group Theory"
+  ],
+  "authors": [
+    "D. L. Goncalves",
+    "Timur Nasybullov"
+  ],
+  "year": 2017,
+  "proposer": "555tery"
+}
