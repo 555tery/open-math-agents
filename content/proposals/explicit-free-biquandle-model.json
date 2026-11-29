@@ -1,0 +1,26 @@
+{
+  "id": "explicit-free-biquandle-model",
+  "title": "Explicit construction of free biquandles",
+  "statement": "Construct an explicit model of the free strong biquandle on a nonempty generating set $X$ in the switch convention of Fenn, Ilyutko, Kauffman and Manturov. Specify the carrier and biquandle operations and prove the universal property: for every strong biquandle $B$ and every map $f:X\\to B$, there is a unique biquandle homomorphism extending $f$. The requested model should describe the operations without presupposing the abstract free biquandle or an equality oracle for it. This is the first question in Problem 28 of the 2014 survey.",
+  "why_open": "The free-biquandle construction question appears in the 2014 survey Unsolved problems in virtual knot theory and combinatorial knot theory, Problem 28, and has a 2004 antecedent. Our issue 64 links a self-contained candidate construction using a free permutation table and free groups. Ishikawa's 2020 adjunction gives abstract existence; whether its concrete construction already meets the historical request requires further investigation. This proposal concerns the explicit model, not just freeness of the associated quandle (the separate BNS question). An AI-assisted candidate solution is publicly documented in the linked research repository. We have not identified an independent solution of the exact target in our targeted literature audit, but independent mathematical review, source fidelity and priority verification remain pending. This is a request for catalogue inclusion and independent assessment, not an assertion that no solution has been claimed. Maintainers are asked whether the historical problem should use the community proposal route or a claimed-result classification.",
+  "references": [
+    "https://arxiv.org/abs/1409.2823v1",
+    "https://doi.org/10.4064/bc103-0-1",
+    "https://arxiv.org/abs/1908.08301v1",
+    "https://doi.org/10.1142/S0129167X20500159",
+    "https://github.com/555tery/quandle-orbit-series/issues/64",
+    "https://github.com/555tery/quandle-orbit-series/blob/main/problem-28a/free-biquandle.pdf"
+  ],
+  "fields": [
+    "General Algebra",
+    "Algebraic Topology"
+  ],
+  "authors": [
+    "Roger Fenn",
+    "Denis P. Ilyutko",
+    "Louis H. Kauffman",
+    "Vassily O. Manturov"
+  ],
+  "year": 2014,
+  "proposer": "555tery"
+}
