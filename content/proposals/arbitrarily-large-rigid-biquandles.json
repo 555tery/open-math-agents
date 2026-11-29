@@ -1,0 +1,22 @@
+{
+  "id": "arbitrarily-large-rigid-biquandles",
+  "title": "Existence of arbitrarily large finite rigid biquandles",
+  "statement": "A biquandle automorphism is a bijection of its underlying set preserving both biquandle operations. A finite biquandle $B$ is rigid if $\\operatorname{Aut}(B)=\\{1\\}$. Does there exist an integer $N$ such that every finite biquandle of cardinality greater than $N$ has a nonidentity automorphism? Equivalently, do finite rigid biquandles exist with arbitrarily large cardinalities? Use the biquandle convention of Bardakov, Nasybullov and Singh.",
+  "why_open": "Problem 5.21 of General constructions of biquandles and their symmetries (2019 preprint) asks whether automorphism groups are necessarily nontrivial above a size threshold. Our issue 11 records a candidate negative answer via a direct permutation construction on the disjoint union of a two-element set, a four-element vector space and a cyclic set of odd order. An AI-assisted candidate solution is publicly documented in the linked research repository. We have not identified an independent solution of the exact target in our targeted literature audit, but independent mathematical review, source fidelity and priority verification remain pending. This is a request for catalogue inclusion and independent assessment, not an assertion that no solution has been claimed. Maintainers are asked whether the historical problem should use the community proposal route or a claimed-result classification.",
+  "references": [
+    "https://arxiv.org/abs/1908.08301v1",
+    "https://doi.org/10.1016/j.jpaa.2021.106936",
+    "https://github.com/555tery/quandle-orbit-series/issues/11"
+  ],
+  "fields": [
+    "General Algebra",
+    "Group Theory"
+  ],
+  "authors": [
+    "Valeriy Bardakov",
+    "Timur Nasybullov",
+    "Mahender Singh"
+  ],
+  "year": 2019,
+  "proposer": "555tery"
+}
