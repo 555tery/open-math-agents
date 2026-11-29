@@ -1,0 +1,23 @@
+{
+  "id": "free-biquandle-associated-quandle",
+  "title": "Freeness of the associated quandle of a free biquandle",
+  "statement": "Let $X$ be a nonempty set and $FB(X)$ the free biquandle on $X$ in the sense of Bardakov, Nasybullov and Singh. For a biquandle with operations $\\underline{*}$ and $\\overline{*}$, its associated right quandle has operation $a*b=R_b^{-1}(a\\underline{*}b)$, where $R_b(a)=a\\overline{*}b$. Is the associated quandle of $FB(X)$ a free quandle (on some set, not necessarily $X$)? Equivalently, can the free biquandle be obtained from a biquandle structure on a free quandle?",
+  "why_open": "Bardakov, Nasybullov and Singh formulate this question after Proposition 4.24 of their 2019 preprint. Issue 55 records a candidate affirmative argument using the free-object universal properties and their biquandle-structure characterization; it does not rely on the separate explicit-model construction. Ishikawa's left adjoint result is relevant prior literature and its exact bearing requires checking. An AI-assisted candidate solution is publicly documented in the linked research repository. We have not identified an independent solution of the exact target in our targeted literature audit, but independent mathematical review, source fidelity and priority verification remain pending. This is a request for catalogue inclusion and independent assessment, not an assertion that no solution has been claimed. Maintainers are asked whether the historical problem should use the community proposal route or a claimed-result classification.",
+  "references": [
+    "https://arxiv.org/abs/1908.08301v1",
+    "https://doi.org/10.1016/j.jpaa.2021.106936",
+    "https://doi.org/10.1142/S0129167X20500159",
+    "https://github.com/555tery/quandle-orbit-series/issues/55",
+    "https://github.com/555tery/quandle-orbit-series/issues/55#issuecomment-7187797953"
+  ],
+  "fields": [
+    "General Algebra"
+  ],
+  "authors": [
+    "Valeriy Bardakov",
+    "Timur Nasybullov",
+    "Mahender Singh"
+  ],
+  "year": 2019,
+  "proposer": "555tery"
+}
